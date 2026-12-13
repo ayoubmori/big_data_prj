@@ -1,0 +1,57 @@
+[
+  {
+    "country": "Afghanistan",
+    "code": "AFG",
+    "continent": "Asia",
+    "date": "2020-01-04",
+    "new_cases": 0,
+    "new_deaths": 0,
+    "total_cases": 0,
+    "total_deaths": 0,
+    "population": 40578847
+  },
+  {
+    "country": "Afghanistan",
+    "code": "AFG",
+    "continent": "Asia",
+    "date": "2020-01-05",
+    "new_cases": 0,
+    "new_deaths": 0,
+    "total_cases": 0,
+    "total_deaths": 0,
+    "population": 40578847
+  },
+  {
+    "country": "Afghanistan",
+    "code": "AFG",
+    "continent": "Asia",
+    "date": "2020-01-06",
+    "new_cases": 0,
+    "new_deaths": 0,
+    "total_cases": 0,
+    "total_deaths": 0,
+    "population": 40578847
+  },
+  {
+    "country": "Afghanistan",
+    "code": "AFG",
+    "continent": "Asia",
+    "date": "2020-01-07",
+    "new_cases": 0,
+    "new_deaths": 0,
+    "total_cases": 0,
+    "total_deaths": 0,
+    "population": 40578847
+  },
+  {
+    "country": "Afghanistan",
+    "code": "AFG",
+    "continent": "Asia",
+    "date": "2020-01-01",
+    "new_cases": null,
+    "new_deaths": null,
+    "total_cases": null,
+    "total_deaths": null,
+    "population": 40578847
+  }
+]
